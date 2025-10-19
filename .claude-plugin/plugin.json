@@ -1,0 +1,8 @@
+{
+  "name": "hono-cli",
+  "description": "Provides Hono CLI skill to make agent know how to use Hono framework.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Aotokitsuruya"
+  }
+}
